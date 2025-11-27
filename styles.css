@@ -1,0 +1,34 @@
+/* CSS for the Close Button */
+        /* ... (CSS remains unchanged) ... */
+        body {
+            background-color: #111111; 
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            height: 100vh;
+            width: 100vw;
+        }
+        #close-button {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            padding: 10px 20px;
+            font-size: 16px;
+            font-weight: bold;
+            color: white;
+            background-color: #a0522d;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+            z-index: 9999;
+            display: none;
+            transition: opacity 0.3s;
+        }
+        #close-button:hover {
+            background-color: #8b4513;
+        }
+        #close-button:active {
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+            transform: translateY(1px);
+        }
